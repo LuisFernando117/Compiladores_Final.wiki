@@ -1,0 +1,2 @@
+Gracias a esta activida pudimos aprender como usar otro metodo de analizador lexico, ya que no solamente existe uno, hay otros los cuales nos ayuda a completar nuestro compilador para que este completo, como en el caso de agregar el JSON.
+Entonces solamente es de editar las librerias incluidas, esto quiere decir, que podemos crear nuestras reglas y condiciones para nuestro analizador lexico.
